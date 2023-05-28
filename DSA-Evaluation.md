@@ -1,7 +1,7 @@
 1)Finding the longest line in a string.
 
-#include<stdio.h>
-#include<stdlib.h>
+include<stdio.h>
+include<stdlib.h>
 int lent(char str[]);
 //void copy(char longest[],char str[]);
 int main()
