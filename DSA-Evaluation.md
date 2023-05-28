@@ -1,4 +1,5 @@
-1)# Finding the longest line in a string.
+1)Finding the longest line in a string.
+
 #include<stdio.h>
 #include<stdlib.h>
 int lent(char str[]);
