@@ -21,3 +21,7 @@
 
 8)Pattern matching
 [pattern matching using file.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585195/pattern.matching.using.file.txt)
+
+ 9)singly link list operations
+[linkedlist dsa evaluation.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585219/linkedlist.dsa.evaluation.txt)
+
