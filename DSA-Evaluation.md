@@ -16,3 +16,8 @@
 6)finding the matrix is symmetric or not.
 [symmetric matrix.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585157/symmetric.matrix.txt)
 
+7)Matrice multiplication.
+[mtaricemultiplication usingpointer.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585194/mtaricemultiplication.usingpointer.txt)
+
+8)Pattern matching
+[pattern matching using file.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585195/pattern.matching.using.file.txt)
