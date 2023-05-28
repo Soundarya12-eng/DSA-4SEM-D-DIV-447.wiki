@@ -1,53 +1,18 @@
 1)Finding the longest line in a string.
+[filelongestline.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585130/filelongestline.txt)
 
-include<stdio.h>
-include<stdlib.h>
-int lent(char str[]);
-//void copy(char longest[],char str[]);
-int main()
-{
-    FILE *fp;
-    char str[100][10],longest[100];
-    int len=0,strlent,i,m,n;
-    fp=fopen("line.txt","r");
-    if(fp==NULL)
-    {
-        printf("error");
-        return 0;
+2)Replacing a word with a given word.
+[pattern evaluation.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585143/pattern.evaluation.txt)
 
-    }
-    while(!feof(fp))
-    {
-        fgets(str[i],100,fp);
-        strlent=lent(str[i]);
-        if(len<strlent)
-        {
-          len=strlent;
-          m=0;
-          n=0;
-          while(str[i][n]!='\0')
-          {
-              longest[m]=str[i][n];
-              m++;
-              n++;
-          }
-          longest[m]='\0';
-        }
-    puts(str[i]);
-    }
-    printf("longest line is\n");
-    puts(longest);
-    fclose(fp);
- return 0;
-}
+3)sorting of numbers with different technique. And finding time complexity.
+[ndom number generation.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585147/ndom.number.generation.txt)
 
-int lent(char str[])
-{
-    int i=0,len=0;
-    while(str[i]!='\0')
-    {
-        i++;
-        len++;
-    }
-    return len;
-}
+4)stack operation using files.
+[stack with file.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585149/stack.with.file.txt)
+
+5)finding the frequency of duplicate number with finding the mode of a number.
+[duplicatenumber.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585152/duplicatenumber.txt)
+
+6)finding the matrix is symmetric or not.
+[symmetric matrix.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585157/symmetric.matrix.txt)
+
