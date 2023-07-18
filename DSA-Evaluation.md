@@ -25,3 +25,7 @@
  9)singly link list operations
 [linkedlist dsa evaluation.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585219/linkedlist.dsa.evaluation.txt)
 
+10)DSA term work 1
+ [01FE21BEC227_DSA_T1.docx](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12081856/01FE21BEC227_DSA_T1.docx)
+
+11)
