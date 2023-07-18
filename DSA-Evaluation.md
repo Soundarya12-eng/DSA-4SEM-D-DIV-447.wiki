@@ -28,4 +28,9 @@
 10)DSA term work 1
  [01FE21BEC227_DSA_T1.docx](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12081856/01FE21BEC227_DSA_T1.docx)
 
-11)
+11)Trees all operations
+[binary all operations.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082345/binary.all.operations.txt)
+
+12)Graph operations
+[bfst.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082331/bfst.txt)
+[dfst.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082341/dfst.txt)
