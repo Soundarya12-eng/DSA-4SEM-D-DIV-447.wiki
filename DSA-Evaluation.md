@@ -25,15 +25,24 @@
  9)singly link list operations
 [linkedlist dsa evaluation.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/11585219/linkedlist.dsa.evaluation.txt)
 
-10)DSA term work 1
+10)to find negative and positive number from a list.
+[findnegandponumber.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138846/findnegandponumber.txt)
+
+11)To create new list and copy content form old list into new list.
+[copiednuminnewlist.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138847/copiednuminnewlist.txt)
+
+13)DSA term work 1
  [01FE21BEC227_DSA_T1.docx](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12081856/01FE21BEC227_DSA_T1.docx)
 
-11)Trees all operations
+14)Trees all operations
 [binary all operations.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082345/binary.all.operations.txt)
 
-12)Graph operations
+15)Graph operations
 [bfst.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082331/bfst.txt)
 [dfst.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12082341/dfst.txt)
 
-13)DSA term work 2
+16)Dikkster algorithm.
+[dijkster.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138848/dijkster.txt)
+
+17)DSA term work 2
 [447_soundarya.docx](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138817/447_soundarya.docx)
