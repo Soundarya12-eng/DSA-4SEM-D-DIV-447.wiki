@@ -31,6 +31,9 @@
 11)To create new list and copy content form old list into new list.
 [copiednuminnewlist.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138847/copiednuminnewlist.txt)
 
+12)To find common and sum of two list.
+[findsumandcommon.txt](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12138859/findsumandcommon.txt)
+
 13)DSA term work 1
  [01FE21BEC227_DSA_T1.docx](https://github.com/Soundarya12-eng/DSA-4SEM-D-DIV-447/files/12081856/01FE21BEC227_DSA_T1.docx)
 
